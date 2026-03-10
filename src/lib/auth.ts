@@ -26,8 +26,7 @@ export const { handlers, auth, signIn, signOut } = NextAuth({
     strategy: hasDB ? "database" : "jwt",
   },
   pages: {
-    signIn: "/",
-    error: "/",
+    error: "/auth-error",
   },
   callbacks: {
     async session({ session, user, token }) {
